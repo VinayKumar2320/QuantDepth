@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Testing & Quality
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+
+# Runtime Data, Caches & Generated Reports
+data/cache/*
+!data/cache/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/historical/*
+!data/historical/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Private / Local-Only Interview Prep Docs (never publish personal interview notes)
+docs/INTERVIEW_GUIDE.md
+docs/DEMO_SCRIPT.md
+docs/JOB_ALIGNMENT.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo

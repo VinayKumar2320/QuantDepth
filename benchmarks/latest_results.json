@@ -1,0 +1,94 @@
+{
+  "hardware": "Darwin 25.6.0 (arm64)",
+  "python": "3.12.16",
+  "results": [
+    {
+      "benchmark": "Returns + Rolling Vol (10,000 records)",
+      "repetitions": 5,
+      "median_ms": 0.84,
+      "min_ms": 0.78,
+      "max_ms": 1.9,
+      "peak_memory_mb": 0.41
+    },
+    {
+      "benchmark": "Returns + Rolling Vol (100,000 records)",
+      "repetitions": 5,
+      "median_ms": 2.65,
+      "min_ms": 2.52,
+      "max_ms": 3.43,
+      "peak_memory_mb": 3.92
+    },
+    {
+      "benchmark": "Returns + Rolling Vol (1,000,000 records)",
+      "repetitions": 3,
+      "median_ms": 23.1,
+      "min_ms": 22.09,
+      "max_ms": 27.6,
+      "peak_memory_mb": 39.11
+    },
+    {
+      "benchmark": "Market Buy Simulation (100 L2 levels)",
+      "repetitions": 5,
+      "median_ms": 2.25,
+      "min_ms": 2.21,
+      "max_ms": 2.34,
+      "peak_memory_mb": 0.07
+    },
+    {
+      "benchmark": "Market Buy Simulation (1,000 L2 levels)",
+      "repetitions": 5,
+      "median_ms": 22.51,
+      "min_ms": 21.22,
+      "max_ms": 22.84,
+      "peak_memory_mb": 0.63
+    },
+    {
+      "benchmark": "Market Buy Simulation (10,000 L2 levels)",
+      "repetitions": 5,
+      "median_ms": 253.46,
+      "min_ms": 238.16,
+      "max_ms": 276.11,
+      "peak_memory_mb": 6.33
+    },
+    {
+      "benchmark": "Multi-Exchange Execution Comparison (3 venues)",
+      "repetitions": 7,
+      "median_ms": 4.52,
+      "min_ms": 4.04,
+      "max_ms": 4.92,
+      "peak_memory_mb": 0.08
+    },
+    {
+      "benchmark": "Smart Order Routing Simulation (3 venues)",
+      "repetitions": 7,
+      "median_ms": 6.19,
+      "min_ms": 5.65,
+      "max_ms": 6.36,
+      "peak_memory_mb": 0.11
+    },
+    {
+      "benchmark": "Backtest MA Crossover (1,000 bars)",
+      "repetitions": 5,
+      "median_ms": 31.07,
+      "min_ms": 30.12,
+      "max_ms": 31.56,
+      "peak_memory_mb": 0.31
+    },
+    {
+      "benchmark": "Excel 13-Sheet Workbook Generation",
+      "repetitions": 3,
+      "median_ms": 135.94,
+      "min_ms": 132.74,
+      "max_ms": 136.91,
+      "peak_memory_mb": 2.55
+    },
+    {
+      "benchmark": "PDF Research Report Generation",
+      "repetitions": 3,
+      "median_ms": 60.15,
+      "min_ms": 59.72,
+      "max_ms": 61.11,
+      "peak_memory_mb": 0.6
+    }
+  ]
+}

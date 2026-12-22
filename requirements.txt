@@ -1,0 +1,20 @@
+# Core Dashboard & Cloud Production Dependencies (Streamlit Community Cloud)
+streamlit>=1.40.0,<2.0.0
+plotly>=5.24.0,<7.0.0
+
+# Quantitative Analytics
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+scipy>=1.14.0,<2.0.0
+scikit-learn>=1.5.0,<2.0.0
+
+# Data Validation & Public Exchange HTTP Client
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+httpx>=0.27.0,<1.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Columnar Storage & Reporting
+pyarrow>=17.0.0,<21.0.0
+openpyxl>=3.1.5,<4.0.0
+reportlab>=4.2.0,<5.0.0
