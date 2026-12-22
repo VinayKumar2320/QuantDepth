@@ -89,7 +89,7 @@ def generate_pdf_report(
         Spacer(1, 8),
         Paragraph("1. Executive Summary", h2_style),
         Paragraph(
-            f"CryptoQuant evaluates multi-exchange cryptocurrency liquidity, simulated trade execution costs, "
+            f"QuantDepth evaluates multi-exchange cryptocurrency liquidity, simulated trade execution costs, "
             f"portfolio risk, strategy backtesting, and market data anomalies. This report reflects "
             f"<b>{data_mode.upper()}</b> inputs only; all orders and portfolio holdings are simulated. "
             f"Gross portfolio exposure: <b>${portfolio_summary.get('gross_exposure_usd', 0):,.2f}</b> | "
@@ -146,8 +146,8 @@ def generate_pdf_report(
             "• Backtests shift signals by 1 bar so decisions at bar t execute at bar t+1 open (zero look-ahead bias).<br/>"
             "• TCA uses backward-only timestamp joins (merge_asof) for arrival-price benchmarks.<br/>"
             "• Offline mode uses deterministic synthetic datasets and is explicitly labeled as such.<br/>"
-            "• No real trades, wallets, or exchange credentials are used anywhere in CryptoQuant.<br/>"
-            "• CryptoQuant is an independent quantitative research and simulated execution platform; it is not affiliated with CryptoQuant.com or any cryptocurrency exchange.<br/>"
+            "• No real trades, wallets, or exchange credentials are used anywhere in QuantDepth.<br/>"
+            "• QuantDepth is an independent analytical and educational project; it is not affiliated with any cryptocurrency exchange or commercial analytics provider.<br/>"
             "• Historical backtest performance does not guarantee future results or constitute investment advice.",
             body_style,
         ),

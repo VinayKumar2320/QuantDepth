@@ -6,7 +6,7 @@ from src.anomalies import detect_anomalies, events_to_df
 from src.ingestion import generate_demo_anomaly_scenarios
 from src.utils.ui import apply_terminal_layout, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Anomaly Detection | CryptoQuant", page_icon="🚨", layout="wide")
+st.set_page_config(page_title="Anomaly Detection | QuantDepth", page_icon="🚨", layout="wide")
 ctx = apply_terminal_layout(
     "Market Anomaly & Data Quality Detection",
     "Distinguish genuine market moves from exchange-specific events and data quality issues",

@@ -3,7 +3,7 @@
 import streamlit as st
 from src.utils.ui import apply_terminal_layout
 
-st.set_page_config(page_title="Methodology | CryptoQuant", page_icon="📚", layout="wide")
+st.set_page_config(page_title="Methodology | QuantDepth", page_icon="📚", layout="wide")
 apply_terminal_layout(
     "Methodology & Documentation",
     "Exact quantitative formulas, timing conventions, data disclaimers & system limitations",

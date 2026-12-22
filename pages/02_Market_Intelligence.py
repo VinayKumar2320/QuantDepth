@@ -7,7 +7,7 @@ import streamlit as st
 from src.analytics import compute_candle_features, compute_cross_exchange_deviations
 from src.utils.ui import apply_terminal_layout, get_services, plotly_dark_layout
 
-st.set_page_config(page_title="Market Intelligence | CryptoQuant", page_icon="📈", layout="wide")
+st.set_page_config(page_title="Market Intelligence | QuantDepth", page_icon="📈", layout="wide")
 ctx = apply_terminal_layout(
     "Live Market Intelligence",
     "Real-time/demo quotes, OHLCV candlesticks, rolling volatility, cross-venue deviations & trade tape",

@@ -15,8 +15,8 @@ from src.portfolio import PortfolioLedger
 from src.storage import DatabaseManager
 
 INDEPENDENT_DISCLAIMER = (
-    "CryptoQuant is an independent quantitative research and simulated execution platform. "
-    "It is not affiliated with CryptoQuant.com or any cryptocurrency exchange. "
+    "QuantDepth is an independent quantitative research and simulated execution platform. "
+    "It is not affiliated with QuantDepth.com or any cryptocurrency exchange. "
     "It does not execute real trades or provide investment advice."
 )
 
@@ -117,7 +117,7 @@ def get_session_id() -> str:
 
 def get_session_export_dir() -> Path:
     """Return an isolated per-session writable directory for generated reports."""
-    out_dir = Path(tempfile.gettempdir()) / "cryptoquant_sessions" / get_session_id() / "exports"
+    out_dir = Path(tempfile.gettempdir()) / "quantdepth_sessions" / get_session_id() / "exports"
     out_dir.mkdir(parents=True, exist_ok=True)
     return out_dir
 
@@ -127,7 +127,7 @@ def get_services() -> tuple[MarketDataService, DatabaseManager]:
         st.session_state["market_service"] = MarketDataService()
     if "db_manager" not in st.session_state:
         # Isolate SQLite storage per visitor session inside a writable temp directory
-        sess_db = Path(tempfile.gettempdir()) / "cryptoquant_sessions" / get_session_id() / "cryptoquant.db"
+        sess_db = Path(tempfile.gettempdir()) / "quantdepth_sessions" / get_session_id() / "quantdepth.db"
         db = DatabaseManager(db_path=sess_db)
         db.seed_reference_data()
         st.session_state["db_manager"] = db
@@ -142,8 +142,8 @@ def apply_terminal_layout(page_title: str, subtitle: str = "") -> dict:
     market_svc, _ = get_services()
 
     with st.sidebar:
-        st.markdown("### ⚡ CryptoQuant")
-        st.caption("Execution & Risk Intelligence Terminal")
+        st.markdown("### 📊 QuantDepth")
+        st.caption("*Understand market liquidity. Measure execution costs. Optimize simulated trade execution.*")
 
         mode_label = st.radio(
             "Data Mode",

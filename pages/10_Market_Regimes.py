@@ -7,7 +7,7 @@ from src.backtesting import STRATEGY_CATALOG, run_backtest
 from src.regimes import analyze_strategy_by_regime, classify_market_regimes
 from src.utils.ui import apply_terminal_layout, get_services, plotly_dark_layout
 
-st.set_page_config(page_title="Market Regimes | CryptoQuant", page_icon="🌊", layout="wide")
+st.set_page_config(page_title="Market Regimes | QuantDepth", page_icon="🌊", layout="wide")
 ctx = apply_terminal_layout(
     "Market Regime Analysis",
     "Rolling look-ahead-free volatility, trend & volume-proxy liquidity regimes vs strategy performance",

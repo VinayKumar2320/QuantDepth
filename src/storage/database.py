@@ -16,7 +16,7 @@ import pandas as pd
 from src.config import settings
 from src.utils import get_logger
 
-logger = get_logger("cryptoquant.storage")
+logger = get_logger("quantdepth.storage")
 
 SCHEMA_SQL = """
 PRAGMA foreign_keys = ON;

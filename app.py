@@ -1,18 +1,18 @@
-"""CryptoQuant — Main Streamlit multipage entry point."""
+"""QuantDepth — Main Streamlit multipage entry point."""
 
 import streamlit as st
 from src.utils.ui import INDEPENDENT_DISCLAIMER, apply_terminal_layout, get_services, kpi_card
 
 st.set_page_config(
-    page_title="CryptoQuant — Execution & Risk Intelligence",
-    page_icon="⚡",
+    page_title="QuantDepth — Crypto Market Liquidity & Trade Execution Intelligence",
+    page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
 ctx = apply_terminal_layout(
-    "CryptoQuant Terminal",
-    "Multi-Exchange Cryptocurrency Liquidity, Trade Execution & Quantitative Risk Intelligence Platform",
+    "QuantDepth",
+    "Crypto Market Liquidity & Trade Execution Intelligence Platform",
 )
 market_svc, db = get_services()
 

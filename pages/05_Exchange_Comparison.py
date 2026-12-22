@@ -6,7 +6,7 @@ from src.config import DEFAULT_EXCHANGE_FEES
 from src.execution import compare_exchange_execution
 from src.utils.ui import apply_terminal_layout, get_services, plotly_dark_layout
 
-st.set_page_config(page_title="Exchange Comparison | CryptoQuant", page_icon="⚖️", layout="wide")
+st.set_page_config(page_title="Exchange Comparison | QuantDepth", page_icon="⚖️", layout="wide")
 ctx = apply_terminal_layout(
     "Multi-Exchange Execution Comparison",
     "Rank exchanges on identical order size — full fills are strictly ranked ahead of partial fills",

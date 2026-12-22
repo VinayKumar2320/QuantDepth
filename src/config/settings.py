@@ -27,7 +27,7 @@ class Settings(BaseSettings):
 
     default_data_mode: Literal["offline", "live"] = "offline"
 
-    database_path: Path = PROJECT_ROOT / "data" / "cache" / "cryptoquant.db"
+    database_path: Path = PROJECT_ROOT / "data" / "cache" / "quantdepth.db"
     cache_dir: Path = PROJECT_ROOT / "data" / "cache"
     export_dir: Path = PROJECT_ROOT / "data" / "exports"
     parquet_dir: Path = PROJECT_ROOT / "data" / "historical"

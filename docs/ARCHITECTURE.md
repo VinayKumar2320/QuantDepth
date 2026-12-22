@@ -1,4 +1,4 @@
-# CryptoQuant — System Architecture
+# QuantDepth — System Architecture
 
 ## Logical Architecture
 

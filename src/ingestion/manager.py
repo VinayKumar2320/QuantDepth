@@ -28,7 +28,7 @@ from src.models import (
 )
 from src.utils import get_logger
 
-logger = get_logger("cryptoquant.ingestion")
+logger = get_logger("quantdepth.ingestion")
 
 
 @dataclass

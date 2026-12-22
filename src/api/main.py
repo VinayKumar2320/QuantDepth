@@ -1,4 +1,4 @@
-"""FastAPI REST backend exposing all CryptoQuant analytical engines."""
+"""FastAPI REST backend exposing all QuantDepth analytical engines."""
 
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ from src.utils import resolve_safe_path
 START_TIME = time.monotonic()
 
 app = FastAPI(
-    title="CryptoQuant API",
+    title="QuantDepth API",
     version=__version__,
     description="Read-only Multi-Exchange Cryptocurrency Liquidity, Trade Execution & Quantitative Risk Intelligence API.",
 )
@@ -402,7 +402,7 @@ async def reports_generate(req: ReportGenerateRequest) -> dict[str, Any]:
 
     ts = datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
     if req.format == "excel":
-        out = resolve_safe_path(settings.export_dir, f"cryptoquant_report_{ts}.xlsx")
+        out = resolve_safe_path(settings.export_dir, f"quantdepth_report_{ts}.xlsx")
         first_ex = next(iter(books.keys()), "demo_alpha")
         ob_levels = (
             pd.DataFrame([{"side": "bid", "price": float(lvl.price), "quantity": float(lvl.quantity), "notional": float(lvl.notional_value)} for lvl in books[first_ex].bids[:20]])
@@ -414,8 +414,8 @@ async def reports_generate(req: ReportGenerateRequest) -> dict[str, Any]:
         )
         return {"format": "excel", "path": str(out), "generated_at": ts}
     elif req.format == "pdf":
-        out = resolve_safe_path(settings.export_dir, f"cryptoquant_report_{ts}.pdf")
-        generate_pdf_report(out, "CryptoQuant Quantitative Research Report", req.mode, liq_df, ex_comp, p_sum, risk, bt_df, tca_res["summary"], anoms)
+        out = resolve_safe_path(settings.export_dir, f"quantdepth_report_{ts}.pdf")
+        generate_pdf_report(out, "QuantDepth Research Report", req.mode, liq_df, ex_comp, p_sum, risk, bt_df, tca_res["summary"], anoms)
         return {"format": "pdf", "path": str(out), "generated_at": ts}
     return {
         "format": "json",

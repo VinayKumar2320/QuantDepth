@@ -60,15 +60,15 @@ def main() -> None:
     anoms = events_to_df(detect_anomalies(generate_demo_anomaly_scenarios()["isolated_exchange_spike"]))
 
     settings.export_dir.mkdir(parents=True, exist_ok=True)
-    xlsx_path = settings.export_dir / "CryptoQuant_Demo_Workbook.xlsx"
-    pdf_path = settings.export_dir / "CryptoQuant_Demo_Research_Report.pdf"
+    xlsx_path = settings.export_dir / "QuantDepth_Demo_Workbook.xlsx"
+    pdf_path = settings.export_dir / "QuantDepth_Demo_Research_Report.pdf"
 
     generate_excel_report(
         xlsx_path, "offline", ov_df, ex_comp, ob_curve, liq_df,
         sim_df, fills_df, tca_res["orders"], p_sum["positions_df"], risk, stress, bt_df, anoms,
     )
     generate_pdf_report(
-        pdf_path, "CryptoQuant Quantitative Research Report (Demo Snapshot)", "offline",
+        pdf_path, "QuantDepth Research Report (Demo Snapshot)", "offline",
         liq_df, ex_comp, p_sum, risk, bt_df, tca_res["summary"], anoms,
     )
     print(f"Generated Excel: {xlsx_path}")

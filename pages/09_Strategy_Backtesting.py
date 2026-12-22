@@ -13,7 +13,7 @@ from src.backtesting import (
 )
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Strategy Backtesting | CryptoQuant", page_icon="🧪", layout="wide")
+st.set_page_config(page_title="Strategy Backtesting | QuantDepth", page_icon="🧪", layout="wide")
 ctx = apply_terminal_layout(
     "Historical Strategy Backtesting",
     "Zero look-ahead simulation (signal at close t → fill at open t+1), fees, slippage & walk-forward validation",

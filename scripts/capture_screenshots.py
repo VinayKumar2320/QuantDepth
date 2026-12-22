@@ -1,4 +1,4 @@
-"""Capture real 1440x900 screenshots of all 14 CryptoQuant Streamlit pages."""
+"""Capture real 1440x900 screenshots of all 14 QuantDepth Streamlit pages."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 OUT_DIR = Path(__file__).resolve().parents[1] / "screenshots"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-BASE = "http://127.0.0.1:8501"
+BASE = "http://127.0.0.1:8502"
 
 PAGES = [
     ("01_executive_overview.png", "/Executive_Overview"),
@@ -41,7 +41,7 @@ def _wait_ready(page, timeout_s: float = 20.0) -> None:
         except Exception:
             pass
         time.sleep(0.4)
-    time.sleep(1.8)
+    time.sleep(3.6)
 
 
 def main() -> None:

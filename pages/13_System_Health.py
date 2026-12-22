@@ -6,7 +6,7 @@ from src import __version__
 from src.storage import SQL_ANALYTICS_QUERIES
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card
 
-st.set_page_config(page_title="System Health | CryptoQuant", page_icon="🖥️", layout="wide")
+st.set_page_config(page_title="System Health | QuantDepth", page_icon="🖥️", layout="wide")
 ctx = apply_terminal_layout(
     "System Health & Observability",
     "Exchange connectivity, latency, cache hit rate, SQLite storage stats & reusable SQL analytics",

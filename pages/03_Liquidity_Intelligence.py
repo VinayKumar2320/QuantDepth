@@ -7,7 +7,7 @@ import streamlit as st
 from src.liquidity import analyze_order_book, build_depth_curve_df, compare_liquidity
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Liquidity Intelligence | CryptoQuant", page_icon="💧", layout="wide")
+st.set_page_config(page_title="Liquidity Intelligence | QuantDepth", page_icon="💧", layout="wide")
 ctx = apply_terminal_layout(
     "Liquidity Intelligence",
     "Level 2 order book depth, relative spreads, imbalance, concentration & price impact estimates",

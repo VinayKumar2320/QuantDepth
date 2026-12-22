@@ -1,26 +1,26 @@
 services:
   dashboard:
     build: .
-    container_name: cryptoquant-dashboard
+    container_name: quantdepth-dashboard
     ports:
       - "8501:8501"
     volumes:
       - ./data:/app/data
     environment:
       - DEFAULT_DATA_MODE=offline
-      - DATABASE_PATH=/app/data/cache/cryptoquant.db
+      - DATABASE_PATH=/app/data/cache/quantdepth.db
     command: streamlit run app.py --server.port=8501 --server.address=0.0.0.0
 
   api:
     build: .
-    container_name: cryptoquant-api
+    container_name: quantdepth-api
     ports:
       - "8000:8000"
     volumes:
       - ./data:/app/data
     environment:
       - DEFAULT_DATA_MODE=offline
-      - DATABASE_PATH=/app/data/cache/cryptoquant.db
+      - DATABASE_PATH=/app/data/cache/quantdepth.db
     command: uvicorn src.api.main:app --host 0.0.0.0 --port 8000
 
   # Optional Redis cache (disabled by default; not required)

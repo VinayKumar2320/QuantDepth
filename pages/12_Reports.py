@@ -16,7 +16,7 @@ from src.risk import calculate_risk_metrics, run_stress_tests
 from src.utils import resolve_safe_path
 from src.utils.ui import apply_terminal_layout, get_services, get_session_export_dir
 
-st.set_page_config(page_title="Reports & Exports | CryptoQuant", page_icon="📄", layout="wide")
+st.set_page_config(page_title="Reports & Exports | QuantDepth", page_icon="📄", layout="wide")
 ctx = apply_terminal_layout(
     "Reports & Exports",
     "Generate institutional 13-sheet Excel workbooks, PDF research reports, CSV & JSON exports",
@@ -50,15 +50,15 @@ if st.button("📦 Generate Full Research Package (Excel + PDF + JSON)", type="p
 
         ts = datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
         export_dir = get_session_export_dir()
-        xlsx_path = resolve_safe_path(export_dir, f"CryptoQuant_Workbook_{ts}.xlsx")
-        pdf_path = resolve_safe_path(export_dir, f"CryptoQuant_Research_Report_{ts}.pdf")
+        xlsx_path = resolve_safe_path(export_dir, f"QuantDepth_Workbook_{ts}.xlsx")
+        pdf_path = resolve_safe_path(export_dir, f"QuantDepth_Research_Report_{ts}.pdf")
 
         generate_excel_report(
             xlsx_path, ctx["mode"], ov_df, ex_comp, ob_curve, liq_df,
             sim_df, fills_df, tca_res["orders"], p_sum["positions_df"], risk, stress, bt_df, anoms,
         )
         generate_pdf_report(
-            pdf_path, "CryptoQuant Quantitative Research Report", ctx["mode"],
+            pdf_path, "QuantDepth Research Report", ctx["mode"],
             liq_df, ex_comp, p_sum, risk, bt_df, tca_res["summary"], anoms,
         )
         json_payload = json.dumps(

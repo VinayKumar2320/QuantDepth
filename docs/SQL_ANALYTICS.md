@@ -1,6 +1,6 @@
 # SQL Analytics Reference (`src/storage/sql_queries.py`)
 
-CryptoQuant stores normalized market data, order book snapshots, simulated executions, portfolio records, backtest runs, and anomaly logs in SQLite (`WAL` mode, foreign keys enabled, parameterized queries only).
+QuantDepth stores normalized market data, order book snapshots, simulated executions, portfolio records, backtest runs, and anomaly logs in SQLite (`WAL` mode, foreign keys enabled, parameterized queries only).
 
 ## 1. Daily Trading Volume by Exchange
 ```sql

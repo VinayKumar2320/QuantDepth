@@ -6,7 +6,7 @@ import streamlit as st
 from src.risk import calculate_risk_metrics, compute_correlation_matrix, run_stress_tests
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Portfolio & Risk | CryptoQuant", page_icon="🛡️", layout="wide")
+st.set_page_config(page_title="Portfolio & Risk | QuantDepth", page_icon="🛡️", layout="wide")
 ctx = apply_terminal_layout(
     "Simulated Portfolio & Quantitative Risk",
     "Weighted-average cost accounting, 24/7 crypto VaR/CVaR/Sharpe/Sortino, correlations & stress tests",

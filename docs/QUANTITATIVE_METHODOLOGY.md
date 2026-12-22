@@ -1,6 +1,6 @@
 # Quantitative Methodology
 
-This document consolidates the formulas used across CryptoQuant's core modules (`MARKET_MICROSTRUCTURE`, `EXECUTION_SIMULATION`, `TRANSACTION_COST_ANALYSIS`, `RISK_METHODOLOGY`, and `BACKTESTING_METHODOLOGY`).
+This document consolidates the formulas used across QuantDepth's core modules (`MARKET_MICROSTRUCTURE`, `EXECUTION_SIMULATION`, `TRANSACTION_COST_ANALYSIS`, `RISK_METHODOLOGY`, and `BACKTESTING_METHODOLOGY`).
 
 ## 1. Market Microstructure (`src/liquidity/engine.py`)
 - **Mid-Price:** $\text{Mid} = \frac{\text{Best Ask} + \text{Best Bid}}{2}$

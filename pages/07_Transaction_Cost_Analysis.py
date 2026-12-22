@@ -8,7 +8,7 @@ from src.ingestion import generate_demo_tca_datasets
 from src.tca import analyze_tca
 from src.utils.ui import apply_terminal_layout, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="TCA | CryptoQuant", page_icon="🔬", layout="wide")
+st.set_page_config(page_title="TCA | QuantDepth", page_icon="🔬", layout="wide")
 ctx = apply_terminal_layout(
     "Transaction Cost Analysis (TCA)",
     "Timestamp-aware merge_asof arrival-price benchmarks, implementation shortfall & root-cause diagnostics",

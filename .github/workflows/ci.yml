@@ -1,4 +1,4 @@
-name: CryptoQuant CI
+name: QuantDepth CI
 
 on:
   push:

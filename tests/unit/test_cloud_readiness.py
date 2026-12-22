@@ -19,7 +19,7 @@ def test_bounded_ttl_cache_eviction():
 
 
 def test_database_auto_creates_missing_parent_dir(tmp_path: Path):
-    nested_db = tmp_path / "deep" / "session_dir" / "cryptoquant.db"
+    nested_db = tmp_path / "deep" / "session_dir" / "quantdepth.db"
     assert not nested_db.parent.exists()
     db = DatabaseManager(db_path=nested_db)
     db.seed_reference_data()
@@ -29,8 +29,8 @@ def test_database_auto_creates_missing_parent_dir(tmp_path: Path):
 
 
 def test_separate_session_databases_are_isolated(tmp_path: Path):
-    db_a = DatabaseManager(db_path=tmp_path / "sess_a" / "cryptoquant.db")
-    db_b = DatabaseManager(db_path=tmp_path / "sess_b" / "cryptoquant.db")
+    db_a = DatabaseManager(db_path=tmp_path / "sess_a" / "quantdepth.db")
+    db_b = DatabaseManager(db_path=tmp_path / "sess_b" / "quantdepth.db")
     db_a.log_health("ui", "INFO", "session-a-only-marker")
     rows_b = db_b.query_all("SELECT message FROM system_health_logs")
     assert len(rows_b) == 0

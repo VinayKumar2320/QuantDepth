@@ -1,4 +1,4 @@
-"""Validated Pydantic data models for CryptoQuant."""
+"""Validated Pydantic data models for QuantDepth."""
 
 from __future__ import annotations
 

@@ -11,7 +11,7 @@ from src.ingestion import generate_demo_anomaly_scenarios
 from src.liquidity import compare_liquidity
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Executive Overview | CryptoQuant", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Executive Overview | QuantDepth", page_icon="📊", layout="wide")
 ctx = apply_terminal_layout(
     "Executive Overview",
     "Cross-exchange liquidity, execution cost snapshot, simulated portfolio, backtest & anomaly summary",

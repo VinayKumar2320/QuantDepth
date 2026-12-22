@@ -150,7 +150,7 @@ def generate_excel_report(
     # 1. Executive Summary (with live Excel formulas!)
     ws_exec = wb.active
     ws_exec.title = "Executive Summary"
-    ws_exec["A1"] = "CryptoQuant — Institutional Research Workbook"
+    ws_exec["A1"] = "QuantDepth — Liquidity & Execution Research Workbook"
     ws_exec["A1"].font = _TITLE_FONT
     ws_exec["A1"].fill = _HEADER_FILL
     ws_exec["A2"] = src_note

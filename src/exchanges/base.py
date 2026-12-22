@@ -21,7 +21,7 @@ from src.models import (
 )
 from src.utils import get_logger
 
-logger = get_logger("cryptoquant.exchanges")
+logger = get_logger("quantdepth.exchanges")
 
 
 class ExchangeAPIError(RuntimeError):
@@ -73,7 +73,7 @@ class BaseExchangeAdapter(ABC):
     ) -> tuple[Any, float]:
         """Perform an async GET request with bounded exponential backoff."""
         url = f"{self.base_url}{path}"
-        headers = {"User-Agent": "CryptoQuant-Research/1.0 (read-only public market data)"}
+        headers = {"User-Agent": "QuantDepth-Research/1.0 (read-only public market data)"}
         owns_client = client is None
         http_client = client or httpx.AsyncClient(timeout=self.timeout_seconds, headers=headers)
         last_exc: Exception | None = None

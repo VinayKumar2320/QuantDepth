@@ -6,7 +6,7 @@ import streamlit as st
 from src.routing import simulate_smart_order_routing
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Smart Order Routing | CryptoQuant", page_icon="🧭", layout="wide")
+st.set_page_config(page_title="Smart Order Routing | QuantDepth", page_icon="🧭", layout="wide")
 ctx = apply_terminal_layout(
     "Smart Order Routing Simulator",
     "Fee-adjusted greedy L2 routing across venues vs single-venue and equal-split baselines",

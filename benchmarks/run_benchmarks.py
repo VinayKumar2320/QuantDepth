@@ -1,4 +1,4 @@
-"""Reproducible performance benchmarking suite for CryptoQuant."""
+"""Reproducible performance benchmarking suite for QuantDepth."""
 
 from __future__ import annotations
 
@@ -134,7 +134,7 @@ def main() -> None:
             _bench(
                 "PDF Research Report Generation",
                 lambda: generate_pdf_report(
-                    tp / "b.pdf", "CryptoQuant Report", "offline", liq_df, ex_comp, p_sum,
+                    tp / "b.pdf", "QuantDepth Report", "offline", liq_df, ex_comp, p_sum,
                     {"annualized_volatility": 0.6, "sharpe_ratio": 1.1, "max_drawdown": -0.15},
                     pd.DataFrame(), tca["summary"], pd.DataFrame(),
                 ),

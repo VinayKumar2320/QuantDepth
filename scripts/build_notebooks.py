@@ -22,7 +22,7 @@ def _nb(cells: list[tuple[str, str]]) -> nbformat.NotebookNode:
 
 NOTEBOOKS: dict[str, list[tuple[str, str]]] = {
     "01_market_microstructure.ipynb": [
-        ("md", "# 01 — Market Microstructure Analysis\n\nExplores bid-ask spreads, mid-prices, and cross-exchange deviations using CryptoQuant's deterministic offline dataset."),
+        ("md", "# 01 — Market Microstructure Analysis\n\nExplores bid-ask spreads, mid-prices, and cross-exchange deviations using QuantDepth's deterministic offline dataset."),
         ("code", "import sys; sys.path.insert(0, '..')\nfrom src.ingestion import MarketDataService\nfrom src.analytics import compute_cross_exchange_deviations\nsvc = MarketDataService()\nquotes, _ = svc.fetch_quotes('BTC/USD', mode='offline')\ndev = compute_cross_exchange_deviations(quotes)\ndev"),
         ("code", "import plotly.express as px\nfig = px.bar(dev, x='exchange', y='spread_bps', title='BTC/USD Spread (bps) by Venue (Synthetic Demo)')\nfig.show()"),
     ],

@@ -10,7 +10,7 @@ from src.execution import compute_size_impact_curve, simulate_order_execution
 from src.models import OrderSide, OrderType
 from src.utils.ui import apply_terminal_layout, get_services, kpi_card, plotly_dark_layout
 
-st.set_page_config(page_title="Execution Simulator | CryptoQuant", page_icon="⚙️", layout="wide")
+st.set_page_config(page_title="Execution Simulator | QuantDepth", page_icon="⚙️", layout="wide")
 ctx = apply_terminal_layout(
     "Trade Execution Simulator",
     "Read-only L2 book-walking simulation with exact Decimal precision, fees, slippage & partial fills",
